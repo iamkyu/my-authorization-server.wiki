@@ -109,10 +109,7 @@ RFC 7662 "OAuth 2.0 Token Introspection "2. Introspection Endpoint > 2.2 Introsp
      Content-Type: application/json
  
      {
-      "active": true,
-      "sub": "207109",
-      "exp": 1515732595,
-      "urn:woowahanfresh:oidc:claims:idp_type": "baeminfresh.com" // "accounts.kakao.com" or "auth.baemin.com"
+      "active": true
      }
 # 실패응답 (유효한 인증요청)
  
