@@ -34,7 +34,7 @@ RFC 6749: OAuth 2.0 "4.4.3. Access Token Response" 규격 사용
        "access_token”:”foo”,
        “refresh_token”:”bar”,
        "token_type”:”Bearer”,
-       "expires_in":3600
+       "expired_in":3600
      }
 ```
 - CODE: 200 OK
